@@ -1,0 +1,49 @@
+{
+  "name": "code-refactoring-performance-optimization-demo",
+  "version": "1.0.0",
+  "description": "A comprehensive demonstration of code refactoring and performance optimization techniques using vanilla JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python3 -m http.server 8000",
+    "dev": "live-server --port=8000",
+    "build": "echo 'No build process needed for vanilla HTML/CSS/JS'",
+    "test": "echo 'No tests configured yet'",
+    "lint": "echo 'No linting configured yet'"
+  },
+  "keywords": [
+    "javascript",
+    "refactoring",
+    "performance",
+    "optimization",
+    "vanilla-js",
+    "task-management",
+    "code-quality",
+    "best-practices",
+    "dom-manipulation",
+    "event-delegation",
+    "state-management",
+    "modular-architecture"
+  ],
+  "author": "Code Refactoring Demo",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/code-refactoring-demo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/example/code-refactoring-demo/issues"
+  },
+  "homepage": "https://github.com/example/code-refactoring-demo#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
